@@ -1,4 +1,4 @@
-To increase productivity of our app development teams while ensuring a compliant state of all cloud assets in our cloud platform, the Central Cloud Team is introducing a new service called **Template Library**. 
+To increase productivity of our app development teams while ensuring a compliant state of all cloud assets in our cloud platform, the Central Cloud Team is introducing a new service called **Template Library**.
 
 The service provides a repository of reusable, dynamic, and security hardened **resource manager templates** that you could use to build your deployments. All artifacts in this library are fully compliant with our "cloud governance framework". The library is based on [template specs](https://github.com/Azure/template-specs), a new capability in Azure Resource Manager that allows developers to refer to these artifacts in form of `ResourceId` that could be referenced in in a similar way as _linked templates_ without a need to stage them to e.g. Azure Blob storage or expose them in a public repository.
 
@@ -18,6 +18,8 @@ Since many AppDev teams at Contoso have adopted Continuous Deployment practice, 
 2. Modify `contoso-template-library.prod.parameters.json` file by adding **objectId** of your Service Principal as new array member of `servicePrincipals` parameter value.
 3. Create a Pull Request and specify your projectId and costPollId in the description.
 4. When the request is reviewed and approved by our team, it will trigger a workflow that will assign a `Reader` role to your SP in the context of the Resource Group hosting the Template Library.
+
+![Diagram](img/template-specs-diagram-1.png)
 
 ## Feedback
 
