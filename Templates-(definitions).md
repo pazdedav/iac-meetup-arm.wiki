@@ -1,6 +1,6 @@
 ## Compliant storage account
 
-Using **contoso-storage** template (`templateSpecs` resource) from the Template Library will deploy a Standard storage account with enforced 'HTTPS traffic' and allowing you to only choose the following values for `storageAccountType`:
+Using **contosoStorage** template (`templateSpecs` resource) from the Template Library will deploy a Standard storage account with enforced 'HTTPS traffic' and allowing you to only choose the following values for `storageAccountType`:
 
 - Standard_GRS (default)
 - Standard_RAGRS
