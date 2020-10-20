@@ -15,7 +15,7 @@ Follow [this guide](https://docs.microsoft.com/en-us/azure/azure-resource-manage
 Since many AppDev teams at Contoso have adopted Continuous Deployment practice, using your user credentials is not an option for Production environment. There is a straightforward way you could onboard your **service principal** that was configured as e.g. a Service Connection in Azure Pipelines or a GitHub secret for GitHub Actions.
 
 1. Create a new branch in **Central Cloud Team** GitHub [repo](https://github.com/pazdedav/iac-meetup-arm).
-2. Modify `contoso-template-library.prod.parameters.json` file by adding **objectId** of your Service Principal as new array member of `servicePrincipals` parameter value.
+2. Modify `contoso-template-library.prod.parameters.json` file by adding **objectId** of your Service Principal as new array member of `servicePrincipals` parameter value. You can create your SP by using e.g. `az ad sp create-for-rbac --name "{sp-name}" --sdk-auth` command.
 3. Create a Pull Request and specify your projectId and costPollId in the description.
 4. When the request is reviewed and approved by our team, it will trigger a workflow that will assign a `Reader` role to your SP in the context of the Resource Group hosting the Template Library.
 
